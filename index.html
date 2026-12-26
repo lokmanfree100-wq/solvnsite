@@ -1,107 +1,118 @@
-<!doctype html>
-<html lang="en" data-api="off">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <!-- One base path for every asset. A page opened at a route address
-         (/mwatch/1396) would otherwise resolve styles/tokens.css and js/app.js
-         under that route — /mwatch/1396/js/app.js — where nothing exists, and the
-         document would sit on its splash veil forever. -->
-    <base href="/" />
-    <meta name="theme-color" content="#0b0c0e" />
-    <meta name="description" content="Solvn — anime &amp; cartoons in HD. One player, no installs, nothing to pay for." />
-    <link rel="canonical" href="https://solvn.site/" />
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Solvn" />
-    <meta property="og:title" content="Solvn — anime &amp; cartoons in HD" />
-    <meta property="og:description" content="Solvn — anime &amp; cartoons in HD. One player, no installs, nothing to pay for." />
-    <meta property="og:url" content="https://solvn.site/" />
-    <meta property="og:image" content="https://solvn.site/assets/solvn-cat.jpg" />
-    <meta property="og:image:width" content="736" />
-    <meta property="og:image:height" content="736" />
-    <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Solvn — anime &amp; cartoons in HD" />
-    <meta name="twitter:description" content="Solvn — anime &amp; cartoons in HD. One player, no installs, nothing to pay for." />
-    <meta name="twitter:image" content="https://solvn.site/assets/solvn-cat.jpg" />
-    <title>Solvn — anime &amp; cartoons in HD</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <!-- Poster art is the bulk of the first paint, so its DNS + TLS handshake
-         starts while the stylesheet loads. The player host is deliberately not
-         named here: its address lives in exactly one place (lib/sources.js), and
-         the frame itself is a click or two away anyway. -->
-    <link rel="preconnect" href="https://s4.anilist.co" crossorigin />
-    <link rel="dns-prefetch" href="https://graphql.anilist.co" />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=Cairo:wght@400;600;700;800&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styles/tokens.css" />
-    <link rel="stylesheet" href="styles/base.css" />
-    <link rel="stylesheet" href="styles/components.css" />
-    <link rel="stylesheet" href="styles/views.css" />
-    <link rel="stylesheet" href="styles/profile.css" />
-    <link rel="stylesheet" href="styles/community.css" />
-    <link rel="stylesheet" href="styles/footer.css" />
-    <link rel="stylesheet" href="styles/layout.css" />
-    <link rel="stylesheet" href="styles/theater.css" />
-    <link rel="stylesheet" href="styles/search.css" />
-    <link rel="stylesheet" href="styles/discuss.css" />
-    <link rel="stylesheet" href="styles/messages.css" />
-    <link rel="stylesheet" href="styles/trades.css" />
-    <link rel="stylesheet" href="styles/arena.css" />
-    <link rel="stylesheet" href="styles/party.css" />
-    <link rel="stylesheet" href="styles/notices.css" />
-    <link rel="stylesheet" href="styles/report.css" />
-    <link rel="stylesheet" href="styles/art.css" />
-    <link rel="stylesheet" href="styles/gacha.css" />
-    <link rel="stylesheet" href="styles/sponsor.css" />
-    <link rel="stylesheet" href="styles/mobile.css" />
-    <link rel="stylesheet" href="styles/maintenance.css" />
-    <!-- Movies & Series: the cinematic hubs and the premium player. -->
-    <link rel="stylesheet" href="styles/movies.css" />
-    <!-- The vibrant glass theme layer. Last, so it can re-light every sheet above
-         it without any of them having to know the default palette changed. -->
-    <link rel="stylesheet" href="styles/vibrant.css" />
-    <!-- The material layer: transparency, rims and depth on every surface. It
-         loads after the theme so its shadows win without !important. -->
-    <link rel="stylesheet" href="styles/glass.css" />
-    <!-- The home featured showcase: its own palette tokens and episode rail. -->
-    <link rel="stylesheet" href="styles/spotlight.css" />
-    <link rel="stylesheet" href="styles/kids.css" />
-    <!-- The tab icon keeps the cat artwork; the startup veil and chrome now
-         use the CSS wordmark and do not download it. -->
-    <link rel="icon" type="image/jpeg" href="assets/solvn-cat.jpg" />
-  </head>
-  <body>
-    <div id="splash" class="splash" aria-hidden="true">
-      <div class="splash-mark">
-        <span class="brand-lockup splash-lockup" aria-hidden="true">
-          <span class="brand-word">solvn</span>
-          <span class="brand-stars" aria-hidden="true">
-            <i class="brand-star brand-star--lead"></i>
-            <i class="brand-star brand-star--tail"></i>
-          </span>
-        </span>
-      </div>
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Solvn packs</title>
+<meta name="claude:search" content="A free card game where any French Wikipedia article can be a card: people, places, animals, films, clubs. Players tear open a booster every ten minutes, collect six rarities, fight quiz duels with attack and defence, bid at auctions against the computer and send cards to friends by code. The same boosters also hold French rappers. In Arabic, French and English. A gacha or booster pack opening game.">
+<meta name="description" content="Open a booster every ten minutes and collect Wikipedia articles as cards.">
+<meta name="theme-color" content="#0c0b0d">
+<link rel="canonical" href="https://solvn.site/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Solvn">
+<meta property="og:title" content="Solvn packs">
+<meta property="og:description" content="Ouvre un booster toutes les 10 minutes : chaque carte est un article de Wikipédia.">
+<meta property="og:url" content="https://solvn.site/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23c1121f'/%3E%3Crect x='9' y='5' width='14' height='22' rx='2' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lalezar&family=League+Gothic&family=Readex+Pro:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="foilK"><stop offset="0" stop-color="#050506"/><stop offset=".2" stop-color="#26252a"/><stop offset=".34" stop-color="#8b8a93"/><stop offset=".46" stop-color="#2c2b30"/><stop offset=".8" stop-color="#141316"/><stop offset="1" stop-color="#000"/></linearGradient>
+<linearGradient id="foilW"><stop offset="0" stop-color="#b9b6be"/><stop offset=".2" stop-color="#f3f1f4"/><stop offset=".34" stop-color="#fff"/><stop offset=".48" stop-color="#e4e1e7"/><stop offset=".82" stop-color="#f6f4f7"/><stop offset="1" stop-color="#a7a3ad"/></linearGradient>
+<symbol id="i-pack" viewBox="0 0 24 24"><path d="M6 3h12v18H6zM6 7h12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></symbol>
+<symbol id="i-album" viewBox="0 0 24 24"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></symbol>
+<symbol id="i-atk" viewBox="0 0 24 24"><path d="M4 4l11 11M20 4L9 15M12.500 17.500l5-5M6.500 12.500l5 5M16 16l4 4M8 16l-4 4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+<symbol id="i-def" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.500 7.500-8 9-4.500-1.500-8-4-8-9V6z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></symbol>
+<symbol id="i-sale" viewBox="0 0 24 24"><path d="M13 3l6 6M10.500 5.500l6 6M12 4.500L8 8.500l6 6 4-4M10 11l-7 7 2.500 2.500 7-7M13 21h8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-swap" viewBox="0 0 24 24"><path d="M4 8h15l-4-4M20 16H5l4 4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</defs></svg>
+
+<header>
+  <a class="logo" href="#boosters">solvn</a>
+  <nav id="tabs">
+    <a href="#boosters"><svg><use href="#i-pack"/></svg><span data-t="boosters"></span></a>
+    <a href="#album"><svg><use href="#i-album"/></svg><span data-t="album"></span></a>
+    <a href="#duel"><svg><use href="#i-atk"/></svg><span data-t="duel"></span></a>
+    <a href="#encheres"><svg><use href="#i-sale"/></svg><span data-t="sale"></span></a>
+    <a href="#echange"><svg><use href="#i-swap"/></svg><span data-t="swap"></span></a>
+  </nav>
+  <span class="coin"><i></i><span><b id="lz">0</b> <span data-t="lz"></span></span></span>
+  <button id="snd" aria-pressed="false"><svg viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10v6h4l6 5V5L8 10z" fill="currentColor"/><path class="wave" d="M18 9q3 4 0 8M21 6q6 7 0 14"/><path class="cut" d="M18 10l6 6M24 10l-6 6"/></svg></button>
+  <div class="lang" role="group" aria-label="Langue"><button data-l="ar" lang="ar">ع</button><button data-l="fr">FR</button><button data-l="en">EN</button></div>
+</header>
+
+<main>
+<section id="v-boosters" class="view">
+  <div class="hero">
+    <h1 data-t="h1"></h1>
+    <div class="packs">
+      <div id="fan" aria-hidden="true"></div>
+      <button class="pack" id="pw"></button>
+      <button class="btn" id="ow" data-t="open"></button>
     </div>
+    <div class="stock"><p id="left" aria-live="off"></p><div id="meter" aria-hidden="true"></div><p class="small" id="note"></p></div>
+  </div>
+  <div class="band odds">
+    <h2 data-t="inpack"></h2>
+    <div class="two"><div id="rates"></div><div id="facts"></div></div>
+  </div>
+</section>
 
-    <a class="skip-link" href="#view">Skip to content</a>
+<section id="v-album" class="view band">
+  <div class="hd"><h2 data-t="album"></h2><p id="have"></p></div>
+  <div id="bars"></div>
+  <div class="tools">
+    <div class="chips" role="group"><button data-k="all" data-t="all"></button><button data-k="wiki" data-t="kwiki"></button><button data-k="rap" data-t="krap"></button><button data-k="fav" data-t="kfav"></button></div>
+    <input id="q" type="search" autocomplete="off">
+    <select id="sort"></select>
+  </div>
+  <div id="grid" class="cards"></div>
+  <p class="mid"><button id="more" class="btn2" data-t="more"></button><button id="dups" class="btn2"></button></p>
+  <h3 class="sub" data-t="goals"></h3>
+  <ul id="goals"></ul>
+</section>
 
-    <div class="app-shell">
-      <header id="topbar" class="topbar"></header>
-      <main id="view" class="view" tabindex="-1"></main>
-      <footer id="sitefoot" class="site-foot"></footer>
-      <nav id="tabbar" class="tabbar" aria-label="Primary"></nav>
-    </div>
+<section id="v-duel" class="view band"><div id="duel"></div></section>
 
-    <div id="toasts" class="toast-stack" role="status" aria-live="polite"></div>
-    <div id="modal-root"></div>
+<section id="v-encheres" class="view band">
+  <div class="hd"><h2 data-t="sale"></h2><p data-t="saleNote"></p></div>
+  <div id="lots" class="lots"></div>
+  <h3 class="sub" data-t="mySales"></h3>
+  <div id="sales" class="lots"></div>
+</section>
 
-    <noscript
-      ><div style="padding: 2rem; color: #fff">Solvn needs JavaScript enabled.</div></noscript
-    >
+<section id="v-echange" class="view band">
+  <div class="hd"><h2 data-t="swap"></h2><p data-t="swapNote"></p></div>
+  <div class="swap">
+    <form id="redeem"><label for="code" data-t="gotCode"></label><textarea id="code" rows="3" spellcheck="false" autocomplete="off"></textarea><button class="btn" data-t="take"></button></form>
+    <div><p class="lab" data-t="giveHow"></p><div id="give" class="cards small5"></div></div>
+  </div>
+</section>
+</main>
 
-    <script type="module" src="js/app.js"></script>
-  </body>
+<footer class="band">
+  <div class="row"><span class="logo" style="margin:0">solvn</span><p><span data-t="saved"></span> <span data-t="fan"></span></p><button id="reset" class="txt" data-t="reset"></button></div>
+  <details><summary data-t="cred"></summary><ul id="credits" dir="ltr"></ul></details>
+</footer>
+<div id="toast" role="status"></div>
+
+<dialog id="stage" aria-label="Booster">
+  <div id="fx"><i></i><i></i><i></i><i></i></div>
+  <button class="x" id="sx"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M4 4l16 16M20 4L4 20"/></svg></button>
+  <div id="spot"></div>
+  <p id="say" aria-live="polite"></p>
+  <div id="acts"><button id="go" class="btn"></button><button id="skip" class="txt"></button></div>
+</dialog>
+<dialog id="zoom"><div id="zc"></div><div id="zi"></div></dialog>
+
+<script src="cards.js"></script>
+<script src="samples.js"></script>
+<script src="pool.js"></script>
+<script src="words.js"></script>
+<script src="app.js"></script>
+</body>
 </html>
